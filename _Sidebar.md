@@ -1,1 +1,1 @@
-1. [[How TO Use|HowToUse]]
+1. [[How To Use|HowToUse]]
