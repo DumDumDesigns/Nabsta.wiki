@@ -7,7 +7,9 @@ Below is a screenshot as of 6/4/2015.
 
 ![](https://github.com/samuelsegal/Nabsta/blob/master/nabsta_6_5_15_screenshot.png)
 
-Note: Currently it is required to use headphones to avoid echo from speakers top microphone. Though without headphones an effect is created that may be appealing to some.
+Note: Currently it is required to use headphones to avoid echo from speakers top microphone. Though without headphones an effect is created that may be appealing to some. 
+
+Currently there is a noticable delay in record mode. This will be fixed.
 
 Below is description of current functionality to be tested.
 
@@ -29,6 +31,5 @@ To be developed:
 6. Ability to share tracks through Share Intents.
 
 More ideas after completion of above.
-
 
 
