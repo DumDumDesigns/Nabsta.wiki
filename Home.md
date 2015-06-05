@@ -1,4 +1,4 @@
-Nabsta is a multi track audio recording application to run on android platforms. 
+### ### Nabsta is a multi track audio recording application to run on android platforms. 
 It will  behave similar to a four track machine or track editor used to dub tracks for music creation. 
 
 Nabsta is still in development / testing phases.
