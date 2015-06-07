@@ -1,1 +1,5 @@
-Create a new Project from 'Nabsta Project' menu drop down item 'New Project'
+### Song or Project Management
+
+* Create a new Project from 'Nabsta Project' menu drop down item 'New Project'. A dialog will be presented for user to enter a song or project name as well as an artist name. Fill these out as and click Create button. This will create a new project with one default track included. A new menu item will appear on menu bar (note: if project name is too long for device menu bar, the new project menu item will be available in the : menu item as a sub menu)
+* To add a track - click on the project / song menu item and select the 'Add Track' sub menu item.
+* To delete a track or multiple tracks - select the delete track sub menu item foudn under the project / song menu item. A dialog will then appear with list of tracks each with a checkbox that can be selected before clicking 'Delete Tracks' to delete all selected tracks.
