@@ -1,3 +1,3 @@
 * [[How To Use|HowToUse]]  
-  *[[Create / Manage Projects (or Song)|ManagingProjects]]  
+  *[[Manage Projects|ManagingProjects]]  
   *[[Recording Tracks|RecordingTracks]]
