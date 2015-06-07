@@ -1,0 +1,1 @@
+Create a new Project from 'Nabsta Project' menu drop down item 'New Project'
